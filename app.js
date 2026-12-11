@@ -32,27 +32,27 @@ const CATALOG = [
   // CHAIRS
   { cat:'Chairs', id:'chair-banquet', name:'Banquet Chair', w:1.5, h:1.5, unit:'ft',
     draw: (w,h,c) => `
-      <rect x="10%" y="8%" width="80%" height="14%" rx="4%" fill="${darken(c)}" opacity="0.9"/>
-      <rect x="10%" y="25%" width="80%" height="65%" rx="8%" fill="${c}" opacity="0.85" stroke="${darken(c)}" stroke-width="1.5"/>` },
+      <rect x="12" y="34" width="76" height="56" rx="7" fill="${c}" opacity="0.85" stroke="${darken(c)}" stroke-width="1.5"/>
+      <path d="M12,36 Q50,4 88,36 L88,26 Q50,8 12,26 Z" fill="${darken(c)}" opacity="0.88"/>` },
 
   { cat:'Chairs', id:'chair-cross', name:'Crossback', w:1.5, h:1.5, unit:'ft',
     draw: (w,h,c) => `
-      <rect x="10%" y="8%" width="80%" height="14%" rx="4%" fill="none" stroke="${c}" stroke-width="2"/>
-      <rect x="10%" y="25%" width="80%" height="65%" rx="8%" fill="none" stroke="${c}" stroke-width="2"/>
-      <line x1="20%" y1="30%" x2="80%" y2="85%" stroke="${c}" stroke-width="1.5" opacity="0.7"/>
-      <line x1="80%" y1="30%" x2="20%" y2="85%" stroke="${c}" stroke-width="1.5" opacity="0.7"/>` },
+      <rect x="12" y="34" width="76" height="56" rx="7" fill="none" stroke="${c}" stroke-width="2"/>
+      <path d="M12,36 Q50,4 88,36" fill="none" stroke="${c}" stroke-width="6" stroke-linecap="round"/>
+      <line x1="18" y1="40" x2="82" y2="86" stroke="${c}" stroke-width="1.5" opacity="0.7"/>
+      <line x1="82" y1="40" x2="18" y2="86" stroke="${c}" stroke-width="1.5" opacity="0.7"/>` },
 
   { cat:'Chairs', id:'chair-ghost', name:'Ghost Chair', w:1.5, h:1.5, unit:'ft',
     draw: (w,h,c) => `
-      <rect x="10%" y="8%" width="80%" height="14%" rx="4%" fill="rgba(200,220,255,0.5)" stroke="#aac" stroke-width="1.5"/>
-      <rect x="10%" y="25%" width="80%" height="65%" rx="8%" fill="rgba(200,220,255,0.35)" stroke="#aac" stroke-width="1.5"/>` },
+      <rect x="12" y="34" width="76" height="56" rx="7" fill="rgba(200,220,255,0.35)" stroke="#aac" stroke-width="1.5"/>
+      <path d="M12,36 Q50,4 88,36 L88,26 Q50,10 12,26 Z" fill="rgba(200,220,255,0.55)" stroke="#aac" stroke-width="1"/>` },
 
   { cat:'Chairs', id:'chair-chiavari', name:'Chiavari', w:1.4, h:1.4, unit:'ft',
     draw: (w,h,c) => `
-      <rect x="10%" y="8%" width="80%" height="14%" rx="3%" fill="none" stroke="${c}" stroke-width="2"/>
-      <rect x="10%" y="25%" width="80%" height="65%" rx="6%" fill="none" stroke="${c}" stroke-width="2"/>
-      <line x1="10%" y1="44%" x2="90%" y2="44%" stroke="${c}" stroke-width="1" opacity="0.5"/>
-      <line x1="10%" y1="62%" x2="90%" y2="62%" stroke="${c}" stroke-width="1" opacity="0.5"/>` },
+      <rect x="12" y="34" width="76" height="56" rx="6" fill="none" stroke="${c}" stroke-width="2"/>
+      <path d="M12,36 Q50,4 88,36" fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round"/>
+      <line x1="12" y1="52" x2="88" y2="52" stroke="${c}" stroke-width="1" opacity="0.45"/>
+      <line x1="12" y1="68" x2="88" y2="68" stroke="${c}" stroke-width="1" opacity="0.45"/>` },
 
   // ─── BARSTOOLS ───────────────────────────────
   // Barstools are smaller than chairs (seat ~15-17" across) and shown
@@ -70,9 +70,9 @@ const CATALOG = [
 
   { cat:'Barstools', id:'barstool-back', name:'Barstool w/ Back', w:1.25, h:1.5, unit:'ft',
     draw:(w,h,c)=>`
-      <rect x="10%" y="5%" width="80%" height="14%" rx="4%" fill="${darken(c)}" opacity="0.85"/>
-      <rect x="10%" y="22%" width="80%" height="72%" rx="8%" fill="${c}" opacity="0.75" stroke="${darken(c)}" stroke-width="1.8"/>
-      <rect x="28%" y="38%" width="44%" height="40%" rx="4%" fill="${darken(c)}" opacity="0.3"/>` },
+      <rect x="12" y="30" width="76" height="62" rx="7" fill="${c}" opacity="0.75" stroke="${darken(c)}" stroke-width="1.8"/>
+      <circle cx="50" cy="61" r="22" fill="${darken(c)}" opacity="0.22"/>
+      <path d="M12,32 Q50,2 88,32 L88,22 Q50,8 12,22 Z" fill="${darken(c)}" opacity="0.85"/>` },
 
   { cat:'Barstools', id:'barstool-swivel', name:'Swivel Barstool', w:1.33, h:1.33, unit:'ft',
     draw:(w,h,c)=>`
@@ -87,10 +87,10 @@ const CATALOG = [
 
   { cat:'Barstools', id:'barstool-cross', name:'Crossback Barstool', w:1.25, h:1.5, unit:'ft',
     draw:(w,h,c)=>`
-      <rect x="10%" y="5%" width="80%" height="14%" rx="4%" fill="${darken(c)}" opacity="0.85"/>
-      <rect x="10%" y="22%" width="80%" height="72%" rx="8%" fill="${c}" opacity="0.75" stroke="${darken(c)}" stroke-width="1.8"/>
-      <line x1="22%" y1="30%" x2="78%" y2="86%" stroke="${darken(c)}" stroke-width="1.5" opacity="0.5"/>
-      <line x1="78%" y1="30%" x2="22%" y2="86%" stroke="${darken(c)}" stroke-width="1.5" opacity="0.5"/>` },
+      <rect x="12" y="30" width="76" height="62" rx="7" fill="${c}" opacity="0.75" stroke="${darken(c)}" stroke-width="1.8"/>
+      <path d="M12,32 Q50,2 88,32" fill="none" stroke="${darken(c)}" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
+      <line x1="18" y1="38" x2="82" y2="88" stroke="${darken(c)}" stroke-width="1.5" opacity="0.5"/>
+      <line x1="82" y1="38" x2="18" y2="88" stroke="${darken(c)}" stroke-width="1.5" opacity="0.5"/>` },
 
   { cat:'Barstools', id:'barstool-saddle', name:'Saddle Barstool', w:1.25, h:1.25, unit:'ft',
     draw:(w,h,c)=>`
@@ -125,26 +125,42 @@ const CATALOG = [
       <rect x="83%" y="28%" width="12%" height="40%" rx="6%" fill="${darken(c)}" opacity="0.9"/>` },
 
   { cat:'Club Chairs', id:'chaise', name:'Chaise Lounge', w:5, h:2.5, unit:'ft',
-    draw: (w,h,c) => `<rect x="2%" y="25%" width="70%" height="55%" rx="10%" fill="${c}" opacity="0.85"/>
-      <rect x="2%" y="10%" width="28%" height="48%" rx="10%" fill="${darken(c)}" opacity="0.8"/>
-      <rect x="2%" y="25%" width="10%" height="55%" rx="6%" fill="${darken(c)}" opacity="0.8"/>
-      <rect x="72%" y="40%" width="26%" height="38%" rx="12%" fill="${c}" opacity="0.6"/>` },
+    draw: (w,h,c) => {
+      const a=w/h, T=100/a, Y=v=>+(v*a).toFixed(1);
+      const mt=T*0.10, mb=T*0.15, mh=T-mt-mb;
+      const legrestH = mh*0.76;
+      return `<rect x="2" y="${Y(mt)}" width="70" height="${Y(mt+mh)-Y(mt)}" rx="10" fill="${c}" opacity="0.85"/>
+        <rect x="2" y="${Y(mt-mh*0.38)}" width="28" height="${Y(mt-mh*0.38+mh*0.48)-Y(mt-mh*0.38)}" rx="10" fill="${darken(c)}" opacity="0.8"/>
+        <rect x="2" y="${Y(mt)}" width="10" height="${Y(mt+mh)-Y(mt)}" rx="6" fill="${darken(c)}" opacity="0.8"/>
+        <rect x="72" y="${Y(mt+mh*0.40)}" width="26" height="${Y(mt+mh*0.40+legrestH)-Y(mt+mh*0.40)}" rx="12" fill="${c}" opacity="0.6"/>`;
+    }
+  },
 
   // SOFAS
   { cat:'Sofas', id:'sofa-2', name:'Sofa 2-Seat', w:5, h:2.8, unit:'ft',
-    draw: (w,h,c) => `<rect x="2%" y="22%" width="96%" height="62%" rx="8%" fill="${c}" opacity="0.85"/>
-      <rect x="2%" y="8%" width="96%" height="30%" rx="7%" fill="${darken(c)}" opacity="0.8"/>
-      <rect x="2%" y="22%" width="13%" height="62%" rx="6%" fill="${darken(c)}" opacity="0.8"/>
-      <rect x="85%" y="22%" width="13%" height="62%" rx="6%" fill="${darken(c)}" opacity="0.8"/>
-      <line x1="50%" y1="22%" x2="50%" y2="84%" stroke="rgba(0,0,0,0.12)" stroke-width="1.5"/>` },
+    draw: (w,h,c) => {
+      const a=w/h, T=100/a, Y=v=>+(v*a).toFixed(1);
+      const mt=T*0.08, mb=T*0.08, mh=T-mt-mb, backH=mh*0.32, seatY=mt+backH;
+      return `<rect x="2" y="${Y(seatY)}" width="96" height="${Y(seatY+mh*0.62)-Y(seatY)}" rx="8" fill="${c}" opacity="0.85"/>
+        <rect x="2" y="${Y(mt)}" width="96" height="${Y(mt+backH)-Y(mt)}" rx="7" fill="${darken(c)}" opacity="0.8"/>
+        <rect x="2" y="${Y(seatY)}" width="13" height="${Y(seatY+mh*0.62)-Y(seatY)}" rx="6" fill="${darken(c)}" opacity="0.8"/>
+        <rect x="85" y="${Y(seatY)}" width="13" height="${Y(seatY+mh*0.62)-Y(seatY)}" rx="6" fill="${darken(c)}" opacity="0.8"/>
+        <line x1="50" y1="${Y(seatY)}" x2="50" y2="${Y(seatY+mh*0.62)}" stroke="rgba(0,0,0,0.12)" stroke-width="1.5"/>`;
+    }
+  },
 
   { cat:'Sofas', id:'sofa-3', name:'Sofa 3-Seat', w:7, h:2.8, unit:'ft',
-    draw: (w,h,c) => `<rect x="2%" y="22%" width="96%" height="62%" rx="8%" fill="${c}" opacity="0.85"/>
-      <rect x="2%" y="8%" width="96%" height="30%" rx="7%" fill="${darken(c)}" opacity="0.8"/>
-      <rect x="2%" y="22%" width="10%" height="62%" rx="6%" fill="${darken(c)}" opacity="0.8"/>
-      <rect x="88%" y="22%" width="10%" height="62%" rx="6%" fill="${darken(c)}" opacity="0.8"/>
-      <line x1="34%" y1="22%" x2="34%" y2="84%" stroke="rgba(0,0,0,0.12)" stroke-width="1.5"/>
-      <line x1="66%" y1="22%" x2="66%" y2="84%" stroke="rgba(0,0,0,0.12)" stroke-width="1.5"/>` },
+    draw: (w,h,c) => {
+      const a=w/h, T=100/a, Y=v=>+(v*a).toFixed(1);
+      const mt=T*0.08, mb=T*0.08, mh=T-mt-mb, backH=mh*0.32, seatY=mt+backH;
+      return `<rect x="2" y="${Y(seatY)}" width="96" height="${Y(seatY+mh*0.62)-Y(seatY)}" rx="8" fill="${c}" opacity="0.85"/>
+        <rect x="2" y="${Y(mt)}" width="96" height="${Y(mt+backH)-Y(mt)}" rx="7" fill="${darken(c)}" opacity="0.8"/>
+        <rect x="2" y="${Y(seatY)}" width="10" height="${Y(seatY+mh*0.62)-Y(seatY)}" rx="6" fill="${darken(c)}" opacity="0.8"/>
+        <rect x="88" y="${Y(seatY)}" width="10" height="${Y(seatY+mh*0.62)-Y(seatY)}" rx="6" fill="${darken(c)}" opacity="0.8"/>
+        <line x1="34" y1="${Y(seatY)}" x2="34" y2="${Y(seatY+mh*0.62)}" stroke="rgba(0,0,0,0.12)" stroke-width="1.5"/>
+        <line x1="66" y1="${Y(seatY)}" x2="66" y2="${Y(seatY+mh*0.62)}" stroke="rgba(0,0,0,0.12)" stroke-width="1.5"/>`;
+    }
+  },
 
   { cat:'Sofas', id:'sectional-l', name:'Sectional (L)', w:8, h:6, unit:'ft',
     draw: (w,h,c) => `<rect x="2%" y="40%" width="58%" height="56%" rx="6%" fill="${c}" opacity="0.85"/>
@@ -194,12 +210,22 @@ const CATALOG = [
       <rect x="5%" y="12%" width="90%" height="76%" rx="3%" fill="${c}" opacity="0.08"/>` },
 
   { cat:'Tables — Rect', id:'tbl-8ft', name:'Rect 8ft', w:8, h:2.5, unit:'ft',
-    draw: (w,h,c) => `<rect x="2%" y="5%" width="96%" height="90%" rx="3%" fill="${c}" opacity="0.15" stroke="${c}" stroke-width="2"/>` },
+    draw: (w,h,c) => {
+      const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);
+      const mt=T*0.05,mh=T*0.90;
+      return `<rect x="2" y="${Y(mt)}" width="96" height="${Y(mt+mh)-Y(mt)}" rx="3" fill="${c}" opacity="0.15" stroke="${c}" stroke-width="2"/>`;
+    }
+  },
 
   { cat:'Tables — Rect', id:'tbl-farm', name:'Farm Table', w:8, h:3, unit:'ft',
-    draw: (w,h,c) => `<rect x="1%" y="4%" width="98%" height="92%" rx="2%" fill="rgba(160,120,70,0.18)" stroke="#8B6340" stroke-width="2"/>
-      <line x1="8%" y1="4%" x2="8%" y2="96%" stroke="#8B6340" stroke-width="1.5"/>
-      <line x1="92%" y1="4%" x2="92%" y2="96%" stroke="#8B6340" stroke-width="1.5"/>` },
+    draw: (w,h,c) => {
+      const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);
+      const mt=T*0.04,mh=T*0.92;
+      return `<rect x="1" y="${Y(mt)}" width="98" height="${Y(mt+mh)-Y(mt)}" rx="2" fill="rgba(160,120,70,0.18)" stroke="#8B6340" stroke-width="2"/>
+        <line x1="8" y1="${Y(mt)}" x2="8" y2="${Y(mt+mh)}" stroke="#8B6340" stroke-width="1.5"/>
+        <line x1="92" y1="${Y(mt)}" x2="92" y2="${Y(mt+mh)}" stroke="#8B6340" stroke-width="1.5"/>`;
+    }
+  },
 
   { cat:'Tables — Rect', id:'tbl-sweetheart', name:'Sweetheart', w:4, h:2.5, unit:'ft',
     draw: (w,h,c) => `<rect x="2%" y="4%" width="96%" height="92%" rx="4%" fill="${c}" opacity="0.18" stroke="${c}" stroke-width="2"/>` },
@@ -303,20 +329,38 @@ const CATALOG = [
     draw: (w,h,c) => `<line x1="2%" y1="50%" x2="98%" y2="50%" stroke="${c}" stroke-width="2" stroke-linecap="round"/>
       ${[10,22,34,46,58,70,82,94].map(x=>`<circle cx="${x}%" cy="50%" r="4%" fill="${c}" opacity="0.7"/>`).join('')}` },
 
-  // BARS & BACK BAR
+  // BARS & BACK BAR — all bars use Y-mapping for aspect-correct rendering
   { cat:'Bars', id:'bar-8ft', name:'Bar 8ft', w:8, h:2.5, unit:'ft',
-    draw: (w,h,c) => `<rect x="1%" y="2%" width="98%" height="96%" rx="3%" fill="rgba(160,100,40,0.22)" stroke="#8B5A2B" stroke-width="2"/>
-      <rect x="1%" y="2%" width="98%" height="35%" rx="3%" fill="rgba(120,70,20,0.3)"/>` },
+    draw: (w,h,c) => {
+      const a=w/h, T=100/a, Y=v=>+(v*a).toFixed(1);
+      const mt=2, hbar=T*0.30, htop=mt+hbar;
+      return `<rect x="1" y="${Y(mt)}" width="98" height="${Y(T)-Y(mt)}" rx="3" fill="rgba(160,100,40,0.22)" stroke="#8B5A2B" stroke-width="2"/>
+        <rect x="1" y="${Y(mt)}" width="98" height="${Y(htop)-Y(mt)}" rx="3" fill="rgba(120,70,20,0.3)"/>`;
+    }
+  },
 
   { cat:'Bars', id:'bar-straight-12', name:'Bar 12ft', w:12, h:2.5, unit:'ft',
-    draw: (w,h,c) => `<rect x="1%" y="2%" width="98%" height="96%" rx="2%" fill="rgba(160,100,40,0.22)" stroke="#8B5A2B" stroke-width="2"/>
-      <rect x="1%" y="2%" width="98%" height="32%" rx="2%" fill="rgba(120,70,20,0.3)"/>` },
+    draw: (w,h,c) => {
+      const a=w/h, T=100/a, Y=v=>+(v*a).toFixed(1);
+      const mt=2, hbar=T*0.28, htop=mt+hbar;
+      return `<rect x="1" y="${Y(mt)}" width="98" height="${Y(T)-Y(mt)}" rx="2" fill="rgba(160,100,40,0.22)" stroke="#8B5A2B" stroke-width="2"/>
+        <rect x="1" y="${Y(mt)}" width="98" height="${Y(htop)-Y(mt)}" rx="2" fill="rgba(120,70,20,0.3)"/>`;
+    }
+  },
 
   { cat:'Bars', id:'backbar', name:'Back Bar Shelf', w:8, h:1.5, unit:'ft',
-    draw: (w,h,c) => `<rect x="1%" y="5%" width="98%" height="90%" rx="3%" fill="rgba(100,70,30,0.2)" stroke="#6B4226" stroke-width="1.5"/>
-      <line x1="1%" y1="40%" x2="99%" y2="40%" stroke="#6B4226" stroke-width="1" opacity="0.6"/>
-      <line x1="1%" y1="70%" x2="99%" y2="70%" stroke="#6B4226" stroke-width="1" opacity="0.6"/>
-      ${[10,20,30,40,50,60,70,80,90].map(x=>`<rect x="${x-3}%" y="10%" width="5%" height="28%" rx="1%" fill="#6B4226" opacity="0.3"/>`).join('')}` },
+    draw: (w,h,c) => {
+      const a=w/h, T=100/a, Y=v=>+(v*a).toFixed(1);
+      const mt=T*0.05, mb=T*0.05, mh=T-mt-mb;
+      const sh1=mt+mh*0.40, sh2=mt+mh*0.70;
+      const bh=mh*0.28;
+      const brackets=[10,20,30,40,50,60,70,80,90].map(x=>`<rect x="${x-3}" y="${Y(mt+mh*0.10)}" width="5" height="${Y(mt+mh*0.10+bh)-Y(mt+mh*0.10)}" rx="1" fill="#6B4226" opacity="0.3"/>`).join('');
+      return `<rect x="1" y="${Y(mt)}" width="98" height="${Y(mt+mh)-Y(mt)}" rx="3" fill="rgba(100,70,30,0.2)" stroke="#6B4226" stroke-width="1.5"/>
+        <line x1="1" y1="${Y(sh1)}" x2="99" y2="${Y(sh1)}" stroke="#6B4226" stroke-width="1" opacity="0.6"/>
+        <line x1="1" y1="${Y(sh2)}" x2="99" y2="${Y(sh2)}" stroke="#6B4226" stroke-width="1" opacity="0.6"/>
+        ${brackets}`;
+    }
+  },
 
   { cat:'Bars', id:'bar-l', name:'Bar (L-Shape)', w:10, h:8, unit:'ft',
     draw: (w,h,c) => `<rect x="1%" y="1%" width="30%" height="98%" rx="3%" fill="rgba(160,100,40,0.22)" stroke="#8B5A2B" stroke-width="2"/>
@@ -331,8 +375,14 @@ const CATALOG = [
       <rect x="72%" y="14%" width="18%" height="72%" rx="50%" fill="#3d6b41" opacity="0.6"/>` },
 
   { cat:'Greenery', id:'hedge-8ft', name:'Hedge 8ft', w:8, h:1.5, unit:'ft',
-    draw: (w,h,c) => `<rect x="1%" y="10%" width="98%" height="80%" rx="6%" fill="#4a7c4e" opacity="0.7"/>
-      ${[4,15,26,37,48,59,70,81,92].map(x=>`<rect x="${x}%" y="14%" width="9%" height="72%" rx="50%" fill="#3d6b41" opacity="0.55"/>`).join('')}` },
+    draw: (w,h,c) => {
+      const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);
+      const mt=T*0.10,mh=T*0.80;
+      const innerY=mt+mh*0.04,innerH=mh*0.72;
+      const bushes=[4,15,26,37,48,59,70,81,92].map(x=>`<rect x="${x}" y="${Y(innerY)}" width="9" height="${Y(innerY+innerH)-Y(innerY)}" rx="50" fill="#3d6b41" opacity="0.55"/>`).join('');
+      return `<rect x="1" y="${Y(mt)}" width="98" height="${Y(mt+mh)-Y(mt)}" rx="6" fill="#4a7c4e" opacity="0.7"/>${bushes}`;
+    }
+  },
 
   // CORT-style rectangular boxwood hedge panels — flat clipped top, planter base
   { cat:'Greenery', id:'boxwood-2x2', name:'Boxwood Panel 2×2\'', w:2, h:2, unit:'ft',
@@ -404,27 +454,27 @@ const CATALOG = [
   // Floor plants — shown as top-down canopy/leaf spread
   { cat:'Plants', id:'plant-palm-small', name:'Palm (Small) 4ft', w:3.5, h:3.5, unit:'ft',
     draw:(w,h,c)=>`
-      <circle cx="50%" cy="50%" r="8%" fill="#5D4E37" opacity=".7"/>
-      <ellipse cx="50%" cy="18%" rx="7%" ry="18%" fill="#3d7a42" opacity=".8" transform="rotate(-15,50,50)"/>
-      <ellipse cx="72%" cy="26%" rx="7%" ry="18%" fill="#4a8c4e" opacity=".75" transform="rotate(30,50,50)"/>
-      <ellipse cx="82%" cy="52%" rx="7%" ry="18%" fill="#3d7a42" opacity=".8" transform="rotate(75,50,50)"/>
-      <ellipse cx="68%" cy="78%" rx="7%" ry="18%" fill="#4a8c4e" opacity=".75" transform="rotate(120,50,50)"/>
-      <ellipse cx="32%" cy="78%" rx="7%" ry="18%" fill="#3d7a42" opacity=".8" transform="rotate(165,50,50)"/>
-      <ellipse cx="18%" cy="52%" rx="7%" ry="18%" fill="#4a8c4e" opacity=".75" transform="rotate(210,50,50)"/>
-      <ellipse cx="28%" cy="26%" rx="7%" ry="18%" fill="#3d7a42" opacity=".8" transform="rotate(255,50,50)"/>` },
+      <ellipse cx="50" cy="16" rx="5" ry="22" fill="#3d7a42" opacity=".85"/>
+      <ellipse cx="50" cy="16" rx="5" ry="22" fill="#4a8c4e" opacity=".82" transform="rotate(51,50,50)"/>
+      <ellipse cx="50" cy="16" rx="5" ry="22" fill="#3d7a42" opacity=".85" transform="rotate(102,50,50)"/>
+      <ellipse cx="50" cy="16" rx="5" ry="22" fill="#4a8c4e" opacity=".82" transform="rotate(154,50,50)"/>
+      <ellipse cx="50" cy="16" rx="5" ry="22" fill="#3d7a42" opacity=".85" transform="rotate(205,50,50)"/>
+      <ellipse cx="50" cy="16" rx="5" ry="22" fill="#4a8c4e" opacity=".82" transform="rotate(256,50,50)"/>
+      <ellipse cx="50" cy="16" rx="5" ry="22" fill="#3d7a42" opacity=".85" transform="rotate(307,50,50)"/>
+      <circle cx="50" cy="50" r="8" fill="#5D4E37" opacity=".75"/>` },
 
   { cat:'Plants', id:'plant-palm-large', name:'Palm (Large) 6ft', w:5.5, h:5.5, unit:'ft',
     draw:(w,h,c)=>`
-      <circle cx="50%" cy="50%" r="6%" fill="#5D4E37" opacity=".7"/>
-      <ellipse cx="50%" cy="14%" rx="6%" ry="20%" fill="#3d7a42" opacity=".82" transform="rotate(-15,50,50)"/>
-      <ellipse cx="70%" cy="21%" rx="6%" ry="20%" fill="#4a8c4e" opacity=".78" transform="rotate(25,50,50)"/>
-      <ellipse cx="84%" cy="44%" rx="6%" ry="20%" fill="#3d7a42" opacity=".82" transform="rotate(65,50,50)"/>
-      <ellipse cx="79%" cy="70%" rx="6%" ry="20%" fill="#4a8c4e" opacity=".78" transform="rotate(110,50,50)"/>
-      <ellipse cx="58%" cy="86%" rx="6%" ry="20%" fill="#3d7a42" opacity=".82" transform="rotate(150,50,50)"/>
-      <ellipse cx="35%" cy="86%" rx="6%" ry="20%" fill="#4a8c4e" opacity=".78" transform="rotate(190,50,50)"/>
-      <ellipse cx="16%" cy="70%" rx="6%" ry="20%" fill="#3d7a42" opacity=".82" transform="rotate(235,50,50)"/>
-      <ellipse cx="14%" cy="44%" rx="6%" ry="20%" fill="#4a8c4e" opacity=".78" transform="rotate(275,50,50)"/>
-      <ellipse cx="28%" cy="21%" rx="6%" ry="20%" fill="#3d7a42" opacity=".82" transform="rotate(315,50,50)"/>` },
+      <ellipse cx="50" cy="12" rx="5" ry="26" fill="#3d7a42" opacity=".85"/>
+      <ellipse cx="50" cy="12" rx="5" ry="26" fill="#4a8c4e" opacity=".82" transform="rotate(40,50,50)"/>
+      <ellipse cx="50" cy="12" rx="5" ry="26" fill="#3d7a42" opacity=".85" transform="rotate(80,50,50)"/>
+      <ellipse cx="50" cy="12" rx="5" ry="26" fill="#4a8c4e" opacity=".82" transform="rotate(120,50,50)"/>
+      <ellipse cx="50" cy="12" rx="5" ry="26" fill="#3d7a42" opacity=".85" transform="rotate(160,50,50)"/>
+      <ellipse cx="50" cy="12" rx="5" ry="26" fill="#4a8c4e" opacity=".82" transform="rotate(200,50,50)"/>
+      <ellipse cx="50" cy="12" rx="5" ry="26" fill="#3d7a42" opacity=".85" transform="rotate(240,50,50)"/>
+      <ellipse cx="50" cy="12" rx="5" ry="26" fill="#4a8c4e" opacity=".82" transform="rotate(280,50,50)"/>
+      <ellipse cx="50" cy="12" rx="5" ry="26" fill="#3d7a42" opacity=".85" transform="rotate(320,50,50)"/>
+      <circle cx="50" cy="50" r="7" fill="#5D4E37" opacity=".75"/>` },
 
   { cat:'Plants', id:'plant-fiddle-leaf', name:'Fiddle Leaf Fig', w:3, h:3, unit:'ft',
     draw:(w,h,c)=>`
@@ -458,15 +508,15 @@ const CATALOG = [
 
   { cat:'Plants', id:'plant-fern', name:'Fern', w:2.5, h:2.5, unit:'ft',
     draw:(w,h,c)=>`
-      <circle cx="50%" cy="50%" r="8%" fill="#5D4E37" opacity=".5"/>
-      <ellipse cx="50%" cy="20%" rx="8%" ry="32%" fill="#3d7a3a" opacity=".8"/>
-      <ellipse cx="68%" cy="28%" rx="8%" ry="30%" fill="#4a8a45" opacity=".75" transform="rotate(30,50,50)"/>
-      <ellipse cx="78%" cy="50%" rx="8%" ry="30%" fill="#3d7a3a" opacity=".8" transform="rotate(60,50,50)"/>
-      <ellipse cx="72%" cy="72%" rx="8%" ry="28%" fill="#4a8a45" opacity=".75" transform="rotate(90,50,50)"/>
-      <ellipse cx="52%" cy="82%" rx="8%" ry="28%" fill="#3d7a3a" opacity=".78" transform="rotate(120,50,50)"/>
-      <ellipse cx="32%" cy="75%" rx="8%" ry="28%" fill="#4a8a45" opacity=".75" transform="rotate(150,50,50)"/>
-      <ellipse cx="22%" cy="55%" rx="8%" ry="28%" fill="#3d7a3a" opacity=".8" transform="rotate(180,50,50)"/>
-      <ellipse cx="28%" cy="32%" rx="8%" ry="30%" fill="#4a8a45" opacity=".75" transform="rotate(210,50,50)"/>` },
+      <ellipse cx="50" cy="15" rx="11" ry="28" fill="#3d7a3a" opacity=".78"/>
+      <ellipse cx="50" cy="15" rx="11" ry="28" fill="#4a8a45" opacity=".72" transform="rotate(45,50,50)"/>
+      <ellipse cx="50" cy="15" rx="11" ry="28" fill="#3d7a3a" opacity=".78" transform="rotate(90,50,50)"/>
+      <ellipse cx="50" cy="15" rx="11" ry="28" fill="#4a8a45" opacity=".72" transform="rotate(135,50,50)"/>
+      <ellipse cx="50" cy="15" rx="11" ry="28" fill="#3d7a3a" opacity=".78" transform="rotate(180,50,50)"/>
+      <ellipse cx="50" cy="15" rx="11" ry="28" fill="#4a8a45" opacity=".72" transform="rotate(225,50,50)"/>
+      <ellipse cx="50" cy="15" rx="11" ry="28" fill="#3d7a3a" opacity=".78" transform="rotate(270,50,50)"/>
+      <ellipse cx="50" cy="15" rx="11" ry="28" fill="#4a8a45" opacity=".72" transform="rotate(315,50,50)"/>
+      <circle cx="50" cy="50" r="9" fill="#5D4E37" opacity=".5"/>` },
 
   { cat:'Plants', id:'plant-monstera', name:'Monstera', w:3, h:3, unit:'ft',
     draw:(w,h,c)=>`
@@ -500,9 +550,17 @@ const CATALOG = [
 
   { cat:'Plants', id:'plant-succulent', name:'Succulent', w:1, h:1, unit:'ft',
     draw:(w,h,c)=>`
-      <circle cx="50%" cy="50%" r="38%" fill="#6a9a55" opacity=".8"/>
-      <circle cx="50%" cy="50%" r="22%" fill="#8ab870" opacity=".85"/>
-      <circle cx="50%" cy="50%" r="10%" fill="#aad090" opacity=".9"/>` },
+      <circle cx="50" cy="50" r="42" fill="#4a7a35" opacity=".6"/>
+      <ellipse cx="50" cy="18" rx="9" ry="20" fill="#7ab850" opacity=".88"/>
+      <ellipse cx="50" cy="18" rx="9" ry="20" fill="#6aac45" opacity=".85" transform="rotate(45,50,50)"/>
+      <ellipse cx="50" cy="18" rx="9" ry="20" fill="#7ab850" opacity=".88" transform="rotate(90,50,50)"/>
+      <ellipse cx="50" cy="18" rx="9" ry="20" fill="#6aac45" opacity=".85" transform="rotate(135,50,50)"/>
+      <ellipse cx="50" cy="18" rx="9" ry="20" fill="#7ab850" opacity=".88" transform="rotate(180,50,50)"/>
+      <ellipse cx="50" cy="18" rx="9" ry="20" fill="#6aac45" opacity=".85" transform="rotate(225,50,50)"/>
+      <ellipse cx="50" cy="18" rx="9" ry="20" fill="#7ab850" opacity=".88" transform="rotate(270,50,50)"/>
+      <ellipse cx="50" cy="18" rx="9" ry="20" fill="#6aac45" opacity=".85" transform="rotate(315,50,50)"/>
+      <circle cx="50" cy="50" r="10" fill="#b0e070" opacity=".95"/>
+      <circle cx="50" cy="50" r="4" fill="#d0f090" opacity=".9"/>` },
 
   { cat:'Plants', id:'plant-agave', name:'Agave / Spiky Plant', w:2, h:2, unit:'ft',
     draw:(w,h,c)=>`
@@ -537,20 +595,26 @@ const CATALOG = [
 
   { cat:'Plants', id:'plant-small-fern', name:'Fern (table)', w:0.75, h:0.75, unit:'ft',
     draw:(w,h,c)=>`
-      <ellipse cx="50%" cy="72%" rx="22%" ry="12%" fill="#5D4E37" opacity=".5"/>
-      <ellipse cx="50%" cy="30%" rx="6%" ry="24%" fill="#3d7a3a" opacity=".8"/>
-      <ellipse cx="68%" cy="38%" rx="6%" ry="20%" fill="#4a8a45" opacity=".75" transform="rotate(35,50,50)"/>
-      <ellipse cx="76%" cy="58%" rx="6%" ry="18%" fill="#3d7a3a" opacity=".78" transform="rotate(70,50,50)"/>
-      <ellipse cx="62%" cy="74%" rx="6%" ry="18%" fill="#4a8a45" opacity=".72" transform="rotate(110,50,50)"/>
-      <ellipse cx="38%" cy="74%" rx="6%" ry="18%" fill="#3d7a3a" opacity=".72" transform="rotate(150,50,50)"/>
-      <ellipse cx="24%" cy="58%" rx="6%" ry="18%" fill="#4a8a45" opacity=".75" transform="rotate(190,50,50)"/>
-      <ellipse cx="30%" cy="38%" rx="6%" ry="20%" fill="#3d7a3a" opacity=".78" transform="rotate(230,50,50)"/>` },
+      <ellipse cx="50" cy="18" rx="10" ry="26" fill="#3d7a3a" opacity=".78"/>
+      <ellipse cx="50" cy="18" rx="10" ry="26" fill="#4a8a45" opacity=".72" transform="rotate(45,50,50)"/>
+      <ellipse cx="50" cy="18" rx="10" ry="26" fill="#3d7a3a" opacity=".78" transform="rotate(90,50,50)"/>
+      <ellipse cx="50" cy="18" rx="10" ry="26" fill="#4a8a45" opacity=".72" transform="rotate(135,50,50)"/>
+      <ellipse cx="50" cy="18" rx="10" ry="26" fill="#3d7a3a" opacity=".78" transform="rotate(180,50,50)"/>
+      <ellipse cx="50" cy="18" rx="10" ry="26" fill="#4a8a45" opacity=".72" transform="rotate(225,50,50)"/>
+      <ellipse cx="50" cy="18" rx="10" ry="26" fill="#3d7a3a" opacity=".78" transform="rotate(270,50,50)"/>
+      <ellipse cx="50" cy="18" rx="10" ry="26" fill="#4a8a45" opacity=".72" transform="rotate(315,50,50)"/>
+      <circle cx="50" cy="50" r="8" fill="#5D4E37" opacity=".5"/>` },
 
   { cat:'Plants', id:'plant-small-succulent', name:'Succulent (table)', w:0.5, h:0.5, unit:'ft',
     draw:(w,h,c)=>`
-      <circle cx="50%" cy="50%" r="42%" fill="#6a9a55" opacity=".8"/>
-      <circle cx="50%" cy="50%" r="26%" fill="#8ab870" opacity=".85"/>
-      <circle cx="50%" cy="50%" r="12%" fill="#aad090" opacity=".9"/>` },
+      <circle cx="50" cy="50" r="42" fill="#4a7a35" opacity=".6"/>
+      <ellipse cx="50" cy="20" rx="9" ry="18" fill="#7ab850" opacity=".88"/>
+      <ellipse cx="50" cy="20" rx="9" ry="18" fill="#6aac45" opacity=".85" transform="rotate(60,50,50)"/>
+      <ellipse cx="50" cy="20" rx="9" ry="18" fill="#7ab850" opacity=".88" transform="rotate(120,50,50)"/>
+      <ellipse cx="50" cy="20" rx="9" ry="18" fill="#6aac45" opacity=".85" transform="rotate(180,50,50)"/>
+      <ellipse cx="50" cy="20" rx="9" ry="18" fill="#7ab850" opacity=".88" transform="rotate(240,50,50)"/>
+      <ellipse cx="50" cy="20" rx="9" ry="18" fill="#6aac45" opacity=".85" transform="rotate(300,50,50)"/>
+      <circle cx="50" cy="50" r="9" fill="#b0e070" opacity=".95"/>` },
 
   { cat:'Plants', id:'plant-small-snake', name:'Snake Plant (table)', w:0.5, h:0.75, unit:'ft',
     draw:(w,h,c)=>`
@@ -709,12 +773,17 @@ const CATALOG = [
       <rect x="87%" y="18%" width="11%" height="62%" rx="5%" fill="${darken(c)}" opacity=".8"/>` },
 
   { cat:'CORT Soft Seating', id:'cort-baja-sofa', name:'Baja Sofa', w:7.17, h:2.5, unit:'ft',
-    draw:(w,h,c)=>`<rect x="2%" y="18%" width="96%" height="62%" rx="8%" fill="${c}" opacity=".85"/>
-      <rect x="2%" y="5%" width="96%" height="28%" rx="7%" fill="${darken(c)}" opacity=".8"/>
-      <rect x="2%" y="18%" width="10%" height="62%" rx="5%" fill="${darken(c)}" opacity=".8"/>
-      <rect x="88%" y="18%" width="10%" height="62%" rx="5%" fill="${darken(c)}" opacity=".8"/>
-      <line x1="34%" y1="18%" x2="34%" y2="80%" stroke="rgba(0,0,0,.1)" stroke-width="1.2"/>
-      <line x1="66%" y1="18%" x2="66%" y2="80%" stroke="rgba(0,0,0,.1)" stroke-width="1.2"/>` },
+    draw:(w,h,c)=>{
+      const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);
+      const mt=T*0.05,backH=T*0.28,seatY=mt+backH;
+      return `<rect x="2" y="${Y(seatY)}" width="96" height="${Y(seatY+T*0.62)-Y(seatY)}" rx="8" fill="${c}" opacity=".85"/>
+        <rect x="2" y="${Y(mt)}" width="96" height="${Y(mt+backH)-Y(mt)}" rx="7" fill="${darken(c)}" opacity=".8"/>
+        <rect x="2" y="${Y(seatY)}" width="10" height="${Y(seatY+T*0.62)-Y(seatY)}" rx="5" fill="${darken(c)}" opacity=".8"/>
+        <rect x="88" y="${Y(seatY)}" width="10" height="${Y(seatY+T*0.62)-Y(seatY)}" rx="5" fill="${darken(c)}" opacity=".8"/>
+        <line x1="34" y1="${Y(seatY)}" x2="34" y2="${Y(seatY+T*0.62)}" stroke="rgba(0,0,0,.1)" stroke-width="1.2"/>
+        <line x1="66" y1="${Y(seatY)}" x2="66" y2="${Y(seatY+T*0.62)}" stroke="rgba(0,0,0,.1)" stroke-width="1.2"/>`;
+    }
+  },
 
   // Brighton (indoor soft seating)
   { cat:'CORT Soft Seating', id:'cort-brighton-armless', name:'Brighton Armless Chair', w:2.71, h:2.71, unit:'ft',
@@ -738,12 +807,17 @@ const CATALOG = [
       <rect x="86%" y="4%" width="12%" height="50%" rx="5%" fill="${darken(c)}" opacity=".8"/>` },
 
   { cat:'CORT Soft Seating', id:'cort-brighton-sofa', name:'Brighton Sofa', w:8.13, h:2.48, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="18%" width="98%" height="62%" rx="7%" fill="${c}" opacity=".85"/>
-      <rect x="1%" y="5%" width="98%" height="28%" rx="6%" fill="${darken(c)}" opacity=".8"/>
-      <rect x="1%" y="18%" width="9%" height="62%" rx="4%" fill="${darken(c)}" opacity=".8"/>
-      <rect x="90%" y="18%" width="9%" height="62%" rx="4%" fill="${darken(c)}" opacity=".8"/>
-      <line x1="34%" y1="18%" x2="34%" y2="80%" stroke="rgba(0,0,0,.1)" stroke-width="1.2"/>
-      <line x1="66%" y1="18%" x2="66%" y2="80%" stroke="rgba(0,0,0,.1)" stroke-width="1.2"/>` },
+    draw:(w,h,c)=>{
+      const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);
+      const mt=T*0.05,backH=T*0.28,seatY=mt+backH;
+      return `<rect x="1" y="${Y(seatY)}" width="98" height="${Y(seatY+T*0.62)-Y(seatY)}" rx="7" fill="${c}" opacity=".85"/>
+        <rect x="1" y="${Y(mt)}" width="98" height="${Y(mt+backH)-Y(mt)}" rx="6" fill="${darken(c)}" opacity=".8"/>
+        <rect x="1" y="${Y(seatY)}" width="9" height="${Y(seatY+T*0.62)-Y(seatY)}" rx="4" fill="${darken(c)}" opacity=".8"/>
+        <rect x="90" y="${Y(seatY)}" width="9" height="${Y(seatY+T*0.62)-Y(seatY)}" rx="4" fill="${darken(c)}" opacity=".8"/>
+        <line x1="34" y1="${Y(seatY)}" x2="34" y2="${Y(seatY+T*0.62)}" stroke="rgba(0,0,0,.1)" stroke-width="1.2"/>
+        <line x1="66" y1="${Y(seatY)}" x2="66" y2="${Y(seatY+T*0.62)}" stroke="rgba(0,0,0,.1)" stroke-width="1.2"/>`;
+    }
+  },
 
   // Cabo (outdoor)
   { cat:'CORT Soft Seating', id:'cort-cabo-chair', name:'Cabo Chair', w:2.63, h:2.88, unit:'ft',
@@ -753,10 +827,15 @@ const CATALOG = [
       <rect x="81%" y="18%" width="14%" height="62%" rx="6%" fill="${darken(c)}" opacity=".8"/>` },
 
   { cat:'CORT Soft Seating', id:'cort-cabo-sofa', name:'Cabo Sofa', w:6.67, h:2.88, unit:'ft',
-    draw:(w,h,c)=>`<rect x="2%" y="18%" width="96%" height="62%" rx="8%" fill="${c}" opacity=".85"/>
-      <rect x="2%" y="5%" width="96%" height="28%" rx="7%" fill="${darken(c)}" opacity=".8"/>
-      <rect x="2%" y="18%" width="10%" height="62%" rx="5%" fill="${darken(c)}" opacity=".8"/>
-      <rect x="88%" y="18%" width="10%" height="62%" rx="5%" fill="${darken(c)}" opacity=".8"/>` },
+    draw:(w,h,c)=>{
+      const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);
+      const mt=T*0.05,backH=T*0.28,seatY=mt+backH;
+      return `<rect x="2" y="${Y(seatY)}" width="96" height="${Y(seatY+T*0.62)-Y(seatY)}" rx="8" fill="${c}" opacity=".85"/>
+        <rect x="2" y="${Y(mt)}" width="96" height="${Y(mt+backH)-Y(mt)}" rx="7" fill="${darken(c)}" opacity=".8"/>
+        <rect x="2" y="${Y(seatY)}" width="10" height="${Y(seatY+T*0.62)-Y(seatY)}" rx="5" fill="${darken(c)}" opacity=".8"/>
+        <rect x="88" y="${Y(seatY)}" width="10" height="${Y(seatY+T*0.62)-Y(seatY)}" rx="5" fill="${darken(c)}" opacity=".8"/>`;
+    }
+  },
 
   // Chandler
   { cat:'CORT Soft Seating', id:'cort-chandler-chair', name:'Chandler Chair', w:3.33, h:2.88, unit:'ft',
@@ -873,10 +952,15 @@ const CATALOG = [
       <rect x="60%" y="5%" width="39%" height="28%" rx="5%" fill="${darken(c)}" opacity=".8"/>` },
 
   { cat:'CORT Soft Seating', id:'cort-munich-sofa-arms', name:'Munich Sofa w/Arms', w:6.21, h:2.25, unit:'ft',
-    draw:(w,h,c)=>`<rect x="2%" y="18%" width="96%" height="62%" rx="8%" fill="${c}" opacity=".85"/>
-      <rect x="2%" y="5%" width="96%" height="28%" rx="7%" fill="${darken(c)}" opacity=".8"/>
-      <rect x="2%" y="18%" width="10%" height="62%" rx="5%" fill="${darken(c)}" opacity=".8"/>
-      <rect x="88%" y="18%" width="10%" height="62%" rx="5%" fill="${darken(c)}" opacity=".8"/>` },
+    draw:(w,h,c)=>{
+      const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);
+      const mt=T*0.05,backH=T*0.28,seatY=mt+backH;
+      return `<rect x="2" y="${Y(seatY)}" width="96" height="${Y(seatY+T*0.62)-Y(seatY)}" rx="8" fill="${c}" opacity=".85"/>
+        <rect x="2" y="${Y(mt)}" width="96" height="${Y(mt+backH)-Y(mt)}" rx="7" fill="${darken(c)}" opacity=".8"/>
+        <rect x="2" y="${Y(seatY)}" width="10" height="${Y(seatY+T*0.62)-Y(seatY)}" rx="5" fill="${darken(c)}" opacity=".8"/>
+        <rect x="88" y="${Y(seatY)}" width="10" height="${Y(seatY+T*0.62)-Y(seatY)}" rx="5" fill="${darken(c)}" opacity=".8"/>`;
+    }
+  },
 
   // Naples
   { cat:'CORT Soft Seating', id:'cort-naples-chair', name:'Naples Chair', w:3, h:2.5, unit:'ft',
@@ -892,10 +976,15 @@ const CATALOG = [
       <rect x="87%" y="18%" width="11%" height="62%" rx="5%" fill="${darken(c)}" opacity=".8"/>` },
 
   { cat:'CORT Soft Seating', id:'cort-naples-sofa', name:'Naples Sofa', w:7.25, h:2.5, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="18%" width="98%" height="62%" rx="7%" fill="${c}" opacity=".85"/>
-      <rect x="1%" y="5%" width="98%" height="28%" rx="6%" fill="${darken(c)}" opacity=".8"/>
-      <rect x="1%" y="18%" width="9%" height="62%" rx="4%" fill="${darken(c)}" opacity=".8"/>
-      <rect x="90%" y="18%" width="9%" height="62%" rx="4%" fill="${darken(c)}" opacity=".8"/>` },
+    draw:(w,h,c)=>{
+      const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);
+      const mt=T*0.05,backH=T*0.28,seatY=mt+backH;
+      return `<rect x="1" y="${Y(seatY)}" width="98" height="${Y(seatY+T*0.62)-Y(seatY)}" rx="7" fill="${c}" opacity=".85"/>
+        <rect x="1" y="${Y(mt)}" width="98" height="${Y(mt+backH)-Y(mt)}" rx="6" fill="${darken(c)}" opacity=".8"/>
+        <rect x="1" y="${Y(seatY)}" width="9" height="${Y(seatY+T*0.62)-Y(seatY)}" rx="4" fill="${darken(c)}" opacity=".8"/>
+        <rect x="90" y="${Y(seatY)}" width="9" height="${Y(seatY+T*0.62)-Y(seatY)}" rx="4" fill="${darken(c)}" opacity=".8"/>`;
+    }
+  },
 
   // Palm Beach
   { cat:'CORT Soft Seating', id:'cort-palmbeach-sofa', name:'Palm Beach Sofa', w:5.75, h:2.42, unit:'ft',
@@ -916,6 +1005,26 @@ const CATALOG = [
       <rect x="1%" y="5%" width="98%" height="28%" rx="6%" fill="${darken(c)}" opacity=".8"/>
       <rect x="1%" y="18%" width="9%" height="62%" rx="4%" fill="${darken(c)}" opacity=".8"/>
       <rect x="90%" y="18%" width="9%" height="62%" rx="4%" fill="${darken(c)}" opacity=".8"/>` },
+
+  // Endless Curved Sofa 191"×37" — very long (5:1), gentle concave bow both edges
+  { cat:'CORT Soft Seating', id:'cort-endless-curved-sofa', name:'Endless Curved Sofa 191"', w:15.92, h:3.08, unit:'ft',
+    draw:(w,h,col)=>{
+      const dk=darken(col);
+      // 5 seat cushions (191" / ~38" each) → 4 dividers in inner zone x=14..86
+      const divs=[1,2,3,4].map(i=>{
+        const x=(14+i*14.4).toFixed(1);
+        return`<line x1="${x}" y1="28" x2="${x}" y2="88" stroke="rgba(0,0,0,.13)" stroke-width="1.5"/>`;
+      }).join('');
+      // Body: both top and bottom edges bow upward (toward sofa back) showing the curve
+      // Top bow: y=12 at ends → y=2 at center (10-unit rise)
+      // Bottom bow: y=88 at ends → y=78 at center (parallel to back edge)
+      return `<path d="M3,12 Q50,2 97,12 L97,88 Q50,78 3,88 Z" fill="${col}" opacity=".85" stroke="${dk}" stroke-width="1.5"/>` +
+             `<path d="M3,12 Q50,2 97,12 L97,30 Q50,20 3,30 Z" fill="${dk}" opacity=".82"/>` +
+             `<rect x="2" y="12" width="12" height="76" rx="3" fill="${dk}" opacity=".88"/>` +
+             `<rect x="86" y="12" width="12" height="76" rx="3" fill="${dk}" opacity=".88"/>` +
+             divs;
+    }
+  },
 
   // Valencia
   { cat:'CORT Soft Seating', id:'cort-valencia-chair', name:'Valencia Chair', w:2.33, h:2.54, unit:'ft',
@@ -1282,13 +1391,13 @@ const CATALOG = [
 
   // VELVET BAR — available 4ft, 6ft, 8ft, 10ft
   { cat:'Chrome — Bars', id:'chrome-velvet-bar-4ft', name:'Velvet Bar 4ft', w:4, h:2, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="4%" fill="${c}" opacity=".22" stroke="${darken(c)}" stroke-width="2"/><rect x="1%" y="2%" width="98%" height="34%" rx="3%" fill="${darken(c)}" opacity=".22"/>` },
+    draw:(w,h,c)=>{const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);const mt=2,hbar=T*0.34,htop=mt+hbar;return`<rect x="1" y="${Y(mt)}" width="98" height="${Y(T)-Y(mt)}" rx="4" fill="${c}" opacity=".22" stroke="${darken(c)}" stroke-width="2"/><rect x="1" y="${Y(mt)}" width="98" height="${Y(htop)-Y(mt)}" rx="3" fill="${darken(c)}" opacity=".22"/>`;} },
   { cat:'Chrome — Bars', id:'chrome-velvet-bar-6ft', name:'Velvet Bar 6ft', w:6, h:1.92, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="4%" fill="${c}" opacity=".22" stroke="${darken(c)}" stroke-width="2"/><rect x="1%" y="2%" width="98%" height="34%" rx="3%" fill="${darken(c)}" opacity=".22"/>` },
+    draw:(w,h,c)=>{const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);const mt=2,hbar=T*0.34,htop=mt+hbar;return`<rect x="1" y="${Y(mt)}" width="98" height="${Y(T)-Y(mt)}" rx="4" fill="${c}" opacity=".22" stroke="${darken(c)}" stroke-width="2"/><rect x="1" y="${Y(mt)}" width="98" height="${Y(htop)-Y(mt)}" rx="3" fill="${darken(c)}" opacity=".22"/>`;} },
   { cat:'Chrome — Bars', id:'chrome-velvet-bar-8ft', name:'Velvet Bar 8ft', w:8, h:2, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="4%" fill="${c}" opacity=".22" stroke="${darken(c)}" stroke-width="2"/><rect x="1%" y="2%" width="98%" height="34%" rx="3%" fill="${darken(c)}" opacity=".22"/>` },
+    draw:(w,h,c)=>{const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);const mt=2,hbar=T*0.34,htop=mt+hbar;return`<rect x="1" y="${Y(mt)}" width="98" height="${Y(T)-Y(mt)}" rx="4" fill="${c}" opacity=".22" stroke="${darken(c)}" stroke-width="2"/><rect x="1" y="${Y(mt)}" width="98" height="${Y(htop)-Y(mt)}" rx="3" fill="${darken(c)}" opacity=".22"/>`;} },
   { cat:'Chrome — Bars', id:'chrome-velvet-bar-10ft', name:'Velvet Bar 10ft', w:10, h:2.04, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="4%" fill="${c}" opacity=".22" stroke="${darken(c)}" stroke-width="2"/><rect x="1%" y="2%" width="98%" height="34%" rx="3%" fill="${darken(c)}" opacity=".22"/>` },
+    draw:(w,h,c)=>{const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);const mt=2,hbar=T*0.34,htop=mt+hbar;return`<rect x="1" y="${Y(mt)}" width="98" height="${Y(T)-Y(mt)}" rx="4" fill="${c}" opacity=".22" stroke="${darken(c)}" stroke-width="2"/><rect x="1" y="${Y(mt)}" width="98" height="${Y(htop)-Y(mt)}" rx="3" fill="${darken(c)}" opacity=".22"/>`;} },
 
   // VELVET BAR ROUND — 10ft, 11ft, 12ft, 15ft, 18ft
   { cat:'Chrome — Bars', id:'chrome-velvet-bar-round-10ft', name:'Velvet Bar Round 10ft', w:10, h:10, unit:'ft',
@@ -1314,63 +1423,63 @@ const CATALOG = [
 
   // FABRIZIO BAR — 4ft, 6ft, 8ft
   { cat:'Chrome — Bars', id:'chrome-fabrizio-bar-4ft', name:'Fabrizio Bar 4ft', w:4, h:1.92, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="4%" fill="rgba(139,90,43,.2)" stroke="#8B5A2B" stroke-width="2"/><rect x="1%" y="2%" width="98%" height="34%" rx="3%" fill="rgba(100,60,20,.25)"/>` },
+    draw:(w,h,c)=>{const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);const mt=2,hbar=T*0.34,htop=mt+hbar;return`<rect x="1" y="${Y(mt)}" width="98" height="${Y(T)-Y(mt)}" rx="4" fill="rgba(139,90,43,.2)" stroke="#8B5A2B" stroke-width="2"/><rect x="1" y="${Y(mt)}" width="98" height="${Y(htop)-Y(mt)}" rx="3" fill="rgba(100,60,20,.25)"/>`;} },
   { cat:'Chrome — Bars', id:'chrome-fabrizio-bar-6ft', name:'Fabrizio Bar 6ft', w:6, h:2.08, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="4%" fill="rgba(139,90,43,.2)" stroke="#8B5A2B" stroke-width="2"/><rect x="1%" y="2%" width="98%" height="34%" rx="3%" fill="rgba(100,60,20,.25)"/>` },
+    draw:(w,h,c)=>{const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);const mt=2,hbar=T*0.34,htop=mt+hbar;return`<rect x="1" y="${Y(mt)}" width="98" height="${Y(T)-Y(mt)}" rx="4" fill="rgba(139,90,43,.2)" stroke="#8B5A2B" stroke-width="2"/><rect x="1" y="${Y(mt)}" width="98" height="${Y(htop)-Y(mt)}" rx="3" fill="rgba(100,60,20,.25)"/>`;} },
   { cat:'Chrome — Bars', id:'chrome-fabrizio-bar-8ft', name:'Fabrizio Bar 8ft', w:8, h:2.42, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="4%" fill="rgba(139,90,43,.2)" stroke="#8B5A2B" stroke-width="2"/><rect x="1%" y="2%" width="98%" height="34%" rx="3%" fill="rgba(100,60,20,.25)"/>` },
+    draw:(w,h,c)=>{const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);const mt=2,hbar=T*0.34,htop=mt+hbar;return`<rect x="1" y="${Y(mt)}" width="98" height="${Y(T)-Y(mt)}" rx="4" fill="rgba(139,90,43,.2)" stroke="#8B5A2B" stroke-width="2"/><rect x="1" y="${Y(mt)}" width="98" height="${Y(htop)-Y(mt)}" rx="3" fill="rgba(100,60,20,.25)"/>`;} },
   { cat:'Chrome — Bars', id:'chrome-fabrizio-bar-round-10ft', name:'Fabrizio Bar Round 10ft', w:10, h:10, unit:'ft',
     draw:(w,h,c)=>`<circle cx="50%" cy="50%" r="48%" fill="rgba(139,90,43,.2)" stroke="#8B5A2B" stroke-width="2"/><circle cx="50%" cy="50%" r="30%" fill="white" opacity=".7"/>` },
 
   // CANE BAR — 4ft, 6ft, 8ft
   { cat:'Chrome — Bars', id:'chrome-cane-bar-4ft', name:'Cane Bar 4ft', w:4, h:2, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="4%" fill="rgba(160,120,60,.22)" stroke="rgba(140,100,40,.7)" stroke-width="2"/><line x1="20%" y1="2%" x2="20%" y2="98%" stroke="rgba(140,100,40,.25)" stroke-width="1.5"/><line x1="40%" y1="2%" x2="40%" y2="98%" stroke="rgba(140,100,40,.25)" stroke-width="1.5"/><line x1="60%" y1="2%" x2="60%" y2="98%" stroke="rgba(140,100,40,.25)" stroke-width="1.5"/><line x1="80%" y1="2%" x2="80%" y2="98%" stroke="rgba(140,100,40,.25)" stroke-width="1.5"/>` },
+    draw:(w,h,c)=>{const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);const mt=2,mh=T-2*mt;const ls=[20,40,60,80].map(x=>`<line x1="${x}" y1="${Y(mt)}" x2="${x}" y2="${Y(mt+mh)}" stroke="rgba(140,100,40,.25)" stroke-width="1.5"/>`).join('');return`<rect x="1" y="${Y(mt)}" width="98" height="${Y(mt+mh)-Y(mt)}" rx="4" fill="rgba(160,120,60,.22)" stroke="rgba(140,100,40,.7)" stroke-width="2"/>${ls}`;} },
   { cat:'Chrome — Bars', id:'chrome-cane-bar-6ft', name:'Cane Bar 6ft', w:6, h:2, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="4%" fill="rgba(160,120,60,.22)" stroke="rgba(140,100,40,.7)" stroke-width="2"/><line x1="14%" y1="2%" x2="14%" y2="98%" stroke="rgba(140,100,40,.25)" stroke-width="1.5"/><line x1="29%" y1="2%" x2="29%" y2="98%" stroke="rgba(140,100,40,.25)" stroke-width="1.5"/><line x1="57%" y1="2%" x2="57%" y2="98%" stroke="rgba(140,100,40,.25)" stroke-width="1.5"/><line x1="71%" y1="2%" x2="71%" y2="98%" stroke="rgba(140,100,40,.25)" stroke-width="1.5"/><line x1="86%" y1="2%" x2="86%" y2="98%" stroke="rgba(140,100,40,.25)" stroke-width="1.5"/>` },
+    draw:(w,h,c)=>{const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);const mt=2,mh=T-2*mt;const ls=[14,29,57,71,86].map(x=>`<line x1="${x}" y1="${Y(mt)}" x2="${x}" y2="${Y(mt+mh)}" stroke="rgba(140,100,40,.25)" stroke-width="1.5"/>`).join('');return`<rect x="1" y="${Y(mt)}" width="98" height="${Y(mt+mh)-Y(mt)}" rx="4" fill="rgba(160,120,60,.22)" stroke="rgba(140,100,40,.7)" stroke-width="2"/>${ls}`;} },
   { cat:'Chrome — Bars', id:'chrome-cane-bar-8ft', name:'Cane Bar 8ft', w:8, h:2, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="4%" fill="rgba(160,120,60,.22)" stroke="rgba(140,100,40,.7)" stroke-width="2"/><line x1="12%" y1="2%" x2="12%" y2="98%" stroke="rgba(140,100,40,.25)" stroke-width="1.5"/><line x1="25%" y1="2%" x2="25%" y2="98%" stroke="rgba(140,100,40,.25)" stroke-width="1.5"/><line x1="37%" y1="2%" x2="37%" y2="98%" stroke="rgba(140,100,40,.25)" stroke-width="1.5"/><line x1="62%" y1="2%" x2="62%" y2="98%" stroke="rgba(140,100,40,.25)" stroke-width="1.5"/><line x1="75%" y1="2%" x2="75%" y2="98%" stroke="rgba(140,100,40,.25)" stroke-width="1.5"/><line x1="88%" y1="2%" x2="88%" y2="98%" stroke="rgba(140,100,40,.25)" stroke-width="1.5"/>` },
+    draw:(w,h,c)=>{const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);const mt=2,mh=T-2*mt;const ls=[12,25,37,62,75,88].map(x=>`<line x1="${x}" y1="${Y(mt)}" x2="${x}" y2="${Y(mt+mh)}" stroke="rgba(140,100,40,.25)" stroke-width="1.5"/>`).join('');return`<rect x="1" y="${Y(mt)}" width="98" height="${Y(mt+mh)-Y(mt)}" rx="4" fill="rgba(160,120,60,.22)" stroke="rgba(140,100,40,.7)" stroke-width="2"/>${ls}`;} },
 
   // RATTAN BAR — 4ft, 6ft, 8ft
   { cat:'Chrome — Bars', id:'chrome-rattan-bar-4ft', name:'Rattan Bar 4ft', w:4, h:2, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="4%" fill="rgba(160,120,60,.2)" stroke="rgba(140,100,40,.7)" stroke-width="2"/><rect x="4%" y="10%" width="92%" height="80%" rx="3%" fill="rgba(140,100,40,.12)" stroke="rgba(140,100,40,.3)" stroke-width="1"/>` },
+    draw:(w,h,c)=>{const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);const mt=2,mh=T-2*mt,my1=mt+mh*0.08,my2=my1+mh*0.80;return`<rect x="1" y="${Y(mt)}" width="98" height="${Y(mt+mh)-Y(mt)}" rx="4" fill="rgba(160,120,60,.2)" stroke="rgba(140,100,40,.7)" stroke-width="2"/><rect x="4" y="${Y(my1)}" width="92" height="${Y(my2)-Y(my1)}" rx="3" fill="rgba(140,100,40,.12)" stroke="rgba(140,100,40,.3)" stroke-width="1"/>`;} },
   { cat:'Chrome — Bars', id:'chrome-rattan-bar-6ft', name:'Rattan Bar 6ft', w:6, h:2, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="4%" fill="rgba(160,120,60,.2)" stroke="rgba(140,100,40,.7)" stroke-width="2"/><rect x="3%" y="10%" width="94%" height="80%" rx="3%" fill="rgba(140,100,40,.12)" stroke="rgba(140,100,40,.3)" stroke-width="1"/>` },
+    draw:(w,h,c)=>{const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);const mt=2,mh=T-2*mt,my1=mt+mh*0.08,my2=my1+mh*0.80;return`<rect x="1" y="${Y(mt)}" width="98" height="${Y(mt+mh)-Y(mt)}" rx="4" fill="rgba(160,120,60,.2)" stroke="rgba(140,100,40,.7)" stroke-width="2"/><rect x="3" y="${Y(my1)}" width="94" height="${Y(my2)-Y(my1)}" rx="3" fill="rgba(140,100,40,.12)" stroke="rgba(140,100,40,.3)" stroke-width="1"/>`;} },
   { cat:'Chrome — Bars', id:'chrome-rattan-bar-8ft', name:'Rattan Bar 8ft', w:8, h:2, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="4%" fill="rgba(160,120,60,.2)" stroke="rgba(140,100,40,.7)" stroke-width="2"/><rect x="2%" y="10%" width="96%" height="80%" rx="3%" fill="rgba(140,100,40,.12)" stroke="rgba(140,100,40,.3)" stroke-width="1"/>` },
+    draw:(w,h,c)=>{const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);const mt=2,mh=T-2*mt,my1=mt+mh*0.08,my2=my1+mh*0.80;return`<rect x="1" y="${Y(mt)}" width="98" height="${Y(mt+mh)-Y(mt)}" rx="4" fill="rgba(160,120,60,.2)" stroke="rgba(140,100,40,.7)" stroke-width="2"/><rect x="2" y="${Y(my1)}" width="96" height="${Y(my2)-Y(my1)}" rx="3" fill="rgba(140,100,40,.12)" stroke="rgba(140,100,40,.3)" stroke-width="1"/>`;} },
 
   // BOIS / YARD BAR — 6ft, 8ft
   { cat:'Chrome — Bars', id:'chrome-bois-bar-6ft', name:'Bois Bar 6ft', w:6, h:2, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="3%" fill="rgba(100,80,50,.2)" stroke="rgba(80,60,30,.7)" stroke-width="2"/><rect x="1%" y="2%" width="98%" height="32%" rx="2%" fill="rgba(80,60,30,.2)"/>` },
+    draw:(w,h,c)=>{const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);const mt=2,hbar=T*0.32,htop=mt+hbar;return`<rect x="1" y="${Y(mt)}" width="98" height="${Y(T)-Y(mt)}" rx="3" fill="rgba(100,80,50,.2)" stroke="rgba(80,60,30,.7)" stroke-width="2"/><rect x="1" y="${Y(mt)}" width="98" height="${Y(htop)-Y(mt)}" rx="2" fill="rgba(80,60,30,.2)"/>`;} },
   { cat:'Chrome — Bars', id:'chrome-bois-bar-8ft', name:'Bois Bar 8ft', w:8, h:2.42, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="3%" fill="rgba(100,80,50,.2)" stroke="rgba(80,60,30,.7)" stroke-width="2"/><rect x="1%" y="2%" width="98%" height="32%" rx="2%" fill="rgba(80,60,30,.2)"/>` },
+    draw:(w,h,c)=>{const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);const mt=2,hbar=T*0.32,htop=mt+hbar;return`<rect x="1" y="${Y(mt)}" width="98" height="${Y(T)-Y(mt)}" rx="3" fill="rgba(100,80,50,.2)" stroke="rgba(80,60,30,.7)" stroke-width="2"/><rect x="1" y="${Y(mt)}" width="98" height="${Y(htop)-Y(mt)}" rx="2" fill="rgba(80,60,30,.2)"/>`;} },
 
   // LEGNO BAR — 6ft, 8ft
   { cat:'Chrome — Bars', id:'chrome-legno-bar-6ft', name:'Legno Bar 6ft', w:6, h:2.5, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="3%" fill="rgba(160,110,50,.2)" stroke="rgba(140,90,30,.6)" stroke-width="2"/><line x1="1%" y1="33%" x2="99%" y2="33%" stroke="rgba(140,90,30,.3)" stroke-width="1.5"/>` },
+    draw:(w,h,c)=>{const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);const mt=2,mh=T-2*mt,shelf=mt+mh*0.33;return`<rect x="1" y="${Y(mt)}" width="98" height="${Y(mt+mh)-Y(mt)}" rx="3" fill="rgba(160,110,50,.2)" stroke="rgba(140,90,30,.6)" stroke-width="2"/><line x1="1" y1="${Y(shelf)}" x2="99" y2="${Y(shelf)}" stroke="rgba(140,90,30,.3)" stroke-width="1.5"/>`;} },
   { cat:'Chrome — Bars', id:'chrome-legno-bar-8ft', name:'Legno Bar 8ft', w:8, h:2.25, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="3%" fill="rgba(160,110,50,.2)" stroke="rgba(140,90,30,.6)" stroke-width="2"/><line x1="1%" y1="33%" x2="99%" y2="33%" stroke="rgba(140,90,30,.3)" stroke-width="1.5"/>` },
+    draw:(w,h,c)=>{const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);const mt=2,mh=T-2*mt,shelf=mt+mh*0.33;return`<rect x="1" y="${Y(mt)}" width="98" height="${Y(mt+mh)-Y(mt)}" rx="3" fill="rgba(160,110,50,.2)" stroke="rgba(140,90,30,.6)" stroke-width="2"/><line x1="1" y1="${Y(shelf)}" x2="99" y2="${Y(shelf)}" stroke="rgba(140,90,30,.3)" stroke-width="1.5"/>`;} },
 
   // CYPRUS BAR — 4ft, 6ft, 8ft + Cyprus Round Bar
   { cat:'Chrome — Bars', id:'chrome-cyprus-bar-4ft', name:'Cyprus Bar 4ft', w:4, h:2.25, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="4%" fill="rgba(180,160,120,.22)" stroke="rgba(160,140,90,.6)" stroke-width="2"/><rect x="1%" y="2%" width="98%" height="34%" rx="3%" fill="rgba(160,140,90,.2)"/>` },
+    draw:(w,h,c)=>{const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);const mt=2,hbar=T*0.34,htop=mt+hbar;return`<rect x="1" y="${Y(mt)}" width="98" height="${Y(T)-Y(mt)}" rx="4" fill="rgba(180,160,120,.22)" stroke="rgba(160,140,90,.6)" stroke-width="2"/><rect x="1" y="${Y(mt)}" width="98" height="${Y(htop)-Y(mt)}" rx="3" fill="rgba(160,140,90,.2)"/>`;} },
   { cat:'Chrome — Bars', id:'chrome-cyprus-bar-6ft', name:'Cyprus Bar 6ft', w:6, h:2.25, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="4%" fill="rgba(180,160,120,.22)" stroke="rgba(160,140,90,.6)" stroke-width="2"/><rect x="1%" y="2%" width="98%" height="34%" rx="3%" fill="rgba(160,140,90,.2)"/>` },
+    draw:(w,h,c)=>{const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);const mt=2,hbar=T*0.34,htop=mt+hbar;return`<rect x="1" y="${Y(mt)}" width="98" height="${Y(T)-Y(mt)}" rx="4" fill="rgba(180,160,120,.22)" stroke="rgba(160,140,90,.6)" stroke-width="2"/><rect x="1" y="${Y(mt)}" width="98" height="${Y(htop)-Y(mt)}" rx="3" fill="rgba(160,140,90,.2)"/>`;} },
   { cat:'Chrome — Bars', id:'chrome-cyprus-bar-8ft', name:'Cyprus Bar 8ft', w:8, h:2.25, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="4%" fill="rgba(180,160,120,.22)" stroke="rgba(160,140,90,.6)" stroke-width="2"/><rect x="1%" y="2%" width="98%" height="34%" rx="3%" fill="rgba(160,140,90,.2)"/>` },
+    draw:(w,h,c)=>{const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);const mt=2,hbar=T*0.34,htop=mt+hbar;return`<rect x="1" y="${Y(mt)}" width="98" height="${Y(T)-Y(mt)}" rx="4" fill="rgba(180,160,120,.22)" stroke="rgba(160,140,90,.6)" stroke-width="2"/><rect x="1" y="${Y(mt)}" width="98" height="${Y(htop)-Y(mt)}" rx="3" fill="rgba(160,140,90,.2)"/>`;} },
   { cat:'Chrome — Bars', id:'chrome-cyprus-bar-round-10ft', name:'Cyprus Round Bar 10ft', w:10, h:10, unit:'ft',
     draw:(w,h,c)=>`<circle cx="50%" cy="50%" r="48%" fill="rgba(180,160,120,.2)" stroke="rgba(160,140,90,.6)" stroke-width="2"/><circle cx="50%" cy="50%" r="30%" fill="white" opacity=".7"/>` },
 
   // CAPRI BAR — 6ft, 8ft
   { cat:'Chrome — Bars', id:'chrome-capri-bar-6ft', name:'Capri Bar 6ft', w:6, h:2, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="4%" fill="rgba(200,185,155,.22)" stroke="rgba(180,160,120,.6)" stroke-width="2"/><rect x="1%" y="2%" width="98%" height="34%" rx="3%" fill="rgba(180,160,120,.22)"/>` },
+    draw:(w,h,c)=>{const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);const mt=2,hbar=T*0.34,htop=mt+hbar;return`<rect x="1" y="${Y(mt)}" width="98" height="${Y(T)-Y(mt)}" rx="4" fill="rgba(200,185,155,.22)" stroke="rgba(180,160,120,.6)" stroke-width="2"/><rect x="1" y="${Y(mt)}" width="98" height="${Y(htop)-Y(mt)}" rx="3" fill="rgba(180,160,120,.22)"/>`;} },
   { cat:'Chrome — Bars', id:'chrome-capri-bar-8ft', name:'Capri Bar 8ft', w:8, h:2, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="4%" fill="rgba(200,185,155,.22)" stroke="rgba(180,160,120,.6)" stroke-width="2"/><rect x="1%" y="2%" width="98%" height="34%" rx="3%" fill="rgba(180,160,120,.22)"/>` },
+    draw:(w,h,c)=>{const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);const mt=2,hbar=T*0.34,htop=mt+hbar;return`<rect x="1" y="${Y(mt)}" width="98" height="${Y(T)-Y(mt)}" rx="4" fill="rgba(200,185,155,.22)" stroke="rgba(180,160,120,.6)" stroke-width="2"/><rect x="1" y="${Y(mt)}" width="98" height="${Y(htop)-Y(mt)}" rx="3" fill="rgba(180,160,120,.22)"/>`;} },
 
   // SNOW BAR — straight, curved, round
   { cat:'Chrome — Bars', id:'chrome-snow-bar-6ft', name:'Snow Bar 6ft', w:6, h:2, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="4%" fill="rgba(200,205,230,.8)" stroke="#8890b8" stroke-width="2"/><rect x="1%" y="2%" width="98%" height="34%" rx="3%" fill="rgba(170,175,210,.35)"/>` },
+    draw:(w,h,c)=>{const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);const mt=2,hbar=T*0.34,htop=mt+hbar;return`<rect x="1" y="${Y(mt)}" width="98" height="${Y(T)-Y(mt)}" rx="4" fill="rgba(200,205,230,.8)" stroke="#8890b8" stroke-width="2"/><rect x="1" y="${Y(mt)}" width="98" height="${Y(htop)-Y(mt)}" rx="3" fill="rgba(170,175,210,.35)"/>`;} },
   { cat:'Chrome — Bars', id:'chrome-snow-bar-8ft', name:'Snow Bar 8ft', w:8, h:2, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="4%" fill="rgba(200,205,230,.8)" stroke="#8890b8" stroke-width="2"/><rect x="1%" y="2%" width="98%" height="34%" rx="3%" fill="rgba(170,175,210,.35)"/>` },
+    draw:(w,h,c)=>{const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);const mt=2,hbar=T*0.34,htop=mt+hbar;return`<rect x="1" y="${Y(mt)}" width="98" height="${Y(T)-Y(mt)}" rx="4" fill="rgba(200,205,230,.8)" stroke="#8890b8" stroke-width="2"/><rect x="1" y="${Y(mt)}" width="98" height="${Y(htop)-Y(mt)}" rx="3" fill="rgba(170,175,210,.35)"/>`;} },
   { cat:'Chrome — Bars', id:'chrome-snow-curved-bar', name:'Snow Curved Bar', w:7.33, h:2.5, unit:'ft',
     draw:(w,h,c)=>`<path d="M2,50 Q50,5 98,50 L98,90 Q50,95 2,90 Z" fill="rgba(200,205,230,.8)" stroke="#8890b8" stroke-width="2"/>` },
   { cat:'Chrome — Bars', id:'chrome-snow-round-bar-10ft', name:'Snow Round Bar 10ft', w:10, h:10, unit:'ft',
@@ -1378,9 +1487,9 @@ const CATALOG = [
 
   // REFLECTION BAR — straight, round
   { cat:'Chrome — Bars', id:'chrome-reflection-bar-6ft', name:'Reflection Bar 6ft', w:6, h:2, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="4%" fill="rgba(180,180,200,.25)" stroke="rgba(150,150,180,.6)" stroke-width="2"/><rect x="1%" y="2%" width="98%" height="34%" rx="3%" fill="rgba(160,160,190,.2)"/>` },
+    draw:(w,h,c)=>{const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);const mt=2,hbar=T*0.34,htop=mt+hbar;return`<rect x="1" y="${Y(mt)}" width="98" height="${Y(T)-Y(mt)}" rx="4" fill="rgba(180,180,200,.25)" stroke="rgba(150,150,180,.6)" stroke-width="2"/><rect x="1" y="${Y(mt)}" width="98" height="${Y(htop)-Y(mt)}" rx="3" fill="rgba(160,160,190,.2)"/>`;} },
   { cat:'Chrome — Bars', id:'chrome-reflection-bar-8ft', name:'Reflection Bar 8ft', w:8, h:2, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="4%" fill="rgba(180,180,200,.25)" stroke="rgba(150,150,180,.6)" stroke-width="2"/><rect x="1%" y="2%" width="98%" height="34%" rx="3%" fill="rgba(160,160,190,.2)"/>` },
+    draw:(w,h,c)=>{const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);const mt=2,hbar=T*0.34,htop=mt+hbar;return`<rect x="1" y="${Y(mt)}" width="98" height="${Y(T)-Y(mt)}" rx="4" fill="rgba(180,180,200,.25)" stroke="rgba(150,150,180,.6)" stroke-width="2"/><rect x="1" y="${Y(mt)}" width="98" height="${Y(htop)-Y(mt)}" rx="3" fill="rgba(160,160,190,.2)"/>`;} },
   { cat:'Chrome — Bars', id:'chrome-reflection-round-10ft', name:'Reflection Round Bar 10ft', w:10, h:10, unit:'ft',
     draw:(w,h,c)=>`<circle cx="50%" cy="50%" r="48%" fill="rgba(180,180,200,.25)" stroke="rgba(150,150,180,.6)" stroke-width="2"/><circle cx="50%" cy="50%" r="30%" fill="rgba(220,220,240,.6)"/>` },
   { cat:'Chrome — Bars', id:'chrome-reflection-round-18ft', name:'Reflection Round Bar 18ft', w:18.67, h:18.67, unit:'ft',
@@ -1388,19 +1497,19 @@ const CATALOG = [
 
   // POSH BAR — 6ft, 8ft
   { cat:'Chrome — Bars', id:'chrome-posh-bar-6ft', name:'Posh Bar 6ft', w:6, h:2, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="4%" fill="rgba(200,185,155,.2)" stroke="rgba(180,160,120,.6)" stroke-width="2.5"/><rect x="3%" y="12%" width="94%" height="76%" rx="3%" fill="rgba(180,160,120,.12)"/>` },
+    draw:(w,h,c)=>{const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);const mt=2,mh=T-2*mt,my1=mt+mh*0.10,my2=my1+mh*0.76;return`<rect x="1" y="${Y(mt)}" width="98" height="${Y(mt+mh)-Y(mt)}" rx="4" fill="rgba(200,185,155,.2)" stroke="rgba(180,160,120,.6)" stroke-width="2.5"/><rect x="3" y="${Y(my1)}" width="94" height="${Y(my2)-Y(my1)}" rx="3" fill="rgba(180,160,120,.12)"/>`;} },
   { cat:'Chrome — Bars', id:'chrome-posh-bar-8ft', name:'Posh Bar 8ft', w:8, h:2.25, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="4%" fill="rgba(200,185,155,.2)" stroke="rgba(180,160,120,.6)" stroke-width="2.5"/><rect x="3%" y="12%" width="94%" height="76%" rx="3%" fill="rgba(180,160,120,.12)"/>` },
+    draw:(w,h,c)=>{const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);const mt=2,mh=T-2*mt,my1=mt+mh*0.10,my2=my1+mh*0.76;return`<rect x="1" y="${Y(mt)}" width="98" height="${Y(mt+mh)-Y(mt)}" rx="4" fill="rgba(200,185,155,.2)" stroke="rgba(180,160,120,.6)" stroke-width="2.5"/><rect x="3" y="${Y(my1)}" width="94" height="${Y(my2)-Y(my1)}" rx="3" fill="rgba(180,160,120,.12)"/>`;} },
 
   // BLANCO BAR — 6ft, 8ft
   { cat:'Chrome — Bars', id:'chrome-blanco-bar-6ft', name:'Blanco Bar 6ft', w:6, h:2, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="4%" fill="rgba(248,248,248,.7)" stroke="#ccc" stroke-width="2"/><rect x="1%" y="2%" width="98%" height="34%" rx="3%" fill="rgba(220,220,220,.4)"/>` },
+    draw:(w,h,c)=>{const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);const mt=2,hbar=T*0.34,htop=mt+hbar;return`<rect x="1" y="${Y(mt)}" width="98" height="${Y(T)-Y(mt)}" rx="4" fill="rgba(248,248,248,.7)" stroke="#ccc" stroke-width="2"/><rect x="1" y="${Y(mt)}" width="98" height="${Y(htop)-Y(mt)}" rx="3" fill="rgba(220,220,220,.4)"/>`;} },
   { cat:'Chrome — Bars', id:'chrome-blanco-bar-8ft', name:'Blanco Bar 8ft', w:8, h:2, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="4%" fill="rgba(248,248,248,.7)" stroke="#ccc" stroke-width="2"/><rect x="1%" y="2%" width="98%" height="34%" rx="3%" fill="rgba(220,220,220,.4)"/>` },
+    draw:(w,h,c)=>{const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);const mt=2,hbar=T*0.34,htop=mt+hbar;return`<rect x="1" y="${Y(mt)}" width="98" height="${Y(T)-Y(mt)}" rx="4" fill="rgba(248,248,248,.7)" stroke="#ccc" stroke-width="2"/><rect x="1" y="${Y(mt)}" width="98" height="${Y(htop)-Y(mt)}" rx="3" fill="rgba(220,220,220,.4)"/>`;} },
 
   // GOLD / NEON / MARBLE / LIGHTBOX / HOLZ / ZIGZAG / SHINE — single sizes
   { cat:'Chrome — Bars', id:'chrome-gold-bar-6ft', name:'Gold Bar 6ft', w:6, h:2, unit:'ft',
-    draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="4%" fill="rgba(200,160,40,.2)" stroke="rgba(180,140,20,.6)" stroke-width="2"/><rect x="1%" y="2%" width="98%" height="34%" rx="3%" fill="rgba(180,140,20,.22)"/>` },
+    draw:(w,h,c)=>{const a=w/h,T=100/a,Y=v=>+(v*a).toFixed(1);const mt=2,hbar=T*0.34,htop=mt+hbar;return`<rect x="1" y="${Y(mt)}" width="98" height="${Y(T)-Y(mt)}" rx="4" fill="rgba(200,160,40,.2)" stroke="rgba(180,140,20,.6)" stroke-width="2"/><rect x="1" y="${Y(mt)}" width="98" height="${Y(htop)-Y(mt)}" rx="3" fill="rgba(180,140,20,.22)"/>`;} },
   { cat:'Chrome — Bars', id:'chrome-marble-bar-6ft', name:'Marble Bar 6ft', w:6, h:2, unit:'ft',
     draw:(w,h,c)=>`<rect x="1%" y="2%" width="98%" height="96%" rx="4%" fill="rgba(220,215,205,.45)" stroke="#aaa" stroke-width="2"/><rect x="1%" y="2%" width="98%" height="34%" rx="3%" fill="rgba(200,195,185,.3)"/>` },
   { cat:'Chrome — Bars', id:'chrome-marble-bar-8ft', name:'Marble Bar 8ft', w:8, h:2, unit:'ft',
@@ -2007,9 +2116,20 @@ const CATALOG = [
     draw:(w,h,c)=>`<circle cx="50%" cy="50%" r="44%" fill="rgba(160,120,60,.7)" stroke="rgba(120,80,30,.8)" stroke-width="2"/>
       <circle cx="50%" cy="50%" r="30%" fill="rgba(140,100,40,.4)" stroke="rgba(120,80,30,.5)" stroke-width="1"/>` },
 
-  // Endless Curved Ottoman 60.5"×37.5"
+  // Endless Curved Ottoman 60.5"×37.5" — crescent/quarter-moon silhouette
+  // Back edge arcs from y=55 at ends up to y=30 at center; front edge parallels it.
+  // Channel stitch lines interpolate between back and front arcs.
   { cat:'CORT Ottomans', id:'cort-endless-curved', name:'Endless Curved Ottoman 60"', w:5.04, h:3.13, unit:'ft',
-    draw:(w,h,c)=>`<path d="M5,50 Q5,10 50,10 Q95,10 95,50 L95,70 Q95,90 50,90 Q5,90 5,70 Z" fill="${c}" opacity=".85" stroke="${darken(c)}" stroke-width="1.5"/>` },
+    draw:(w,h,c)=>{
+      const dk=darken(c);
+      // 4 channel lines — each parameterised between back (ye=55,yc=5) and front (ye=90,yc=40)
+      const ch=[0.2,0.4,0.6,0.8].map(t=>{
+        const ye=(55+t*35).toFixed(0), yc=(5+t*35).toFixed(0);
+        return`<path d="M3,${ye} Q50,${yc} 97,${ye}" fill="none" stroke="rgba(0,0,0,.18)" stroke-width="1.2"/>`;
+      }).join('');
+      return`<path d="M3,55 Q50,5 97,55 L97,90 Q50,40 3,90 Z" fill="${c}" opacity=".87" stroke="${dk}" stroke-width="1.8"/>` + ch;
+    }
+  },
 
   // Endless Half Round Ottoman 34.5"×34.5"
   { cat:'CORT Ottomans', id:'cort-endless-halfround', name:'Endless Half Round Ottoman', w:2.88, h:2.88, unit:'ft',
@@ -2940,23 +3060,20 @@ const CATALOG = [
 
   // ─── AFR — Sofas ──────────────────────────────────
   { cat:'AFR — Sofas', id:'afr-arcadia-sectional', name:'Arcadia Curved Sectional 110"', w:9.17, h:4.5, unit:'ft',
-    // Curved C-sectional: top-down view. Circle center (50,50).
-    // Outer arc R=45 (back of sofa, arcs through top at y=5), seat inner R=28 (seat front curves through y=78).
-    // Back cushion strip: R 36→45. Tufting lines radiate at 30/60/90/120/150° (standard math, y-up).
+    // Arms at y=80 (bottom). Outer arc r=52 peaks at y≈6; back cushion r=44 peaks at y≈18; inner seat r=38 peaks at y≈30.
+    // This fills ~80% of the bounding box height so the curvature stays visible at the real 2:1 display ratio.
     draw:(w,h,col)=>{
       const dk=darken(col);
-      const t=[30,60,90,120,150].map(d=>{
-        const r=d*Math.PI/180,cs=Math.cos(r),sn=Math.sin(r);
-        return`<line x1="${(50+28*cs).toFixed(1)}" y1="${(50-28*sn).toFixed(1)}" x2="${(50+45*cs).toFixed(1)}" y2="${(50-45*sn).toFixed(1)}" stroke="rgba(0,0,0,.13)" stroke-width="1.5"/>`;
+      // Tufting lines: radiate from (50,80) through the back-cushion band (r 38→50)
+      const t=[50,70,90,110,130].map(d=>{
+        const r=d*Math.PI/180;
+        return`<line x1="${(50+38*Math.cos(r)).toFixed(1)}" y1="${(80-38*Math.sin(r)).toFixed(1)}" x2="${(50+50*Math.cos(r)).toFixed(1)}" y2="${(80-50*Math.sin(r)).toFixed(1)}" stroke="rgba(0,0,0,.13)" stroke-width="1.5"/>`;
       }).join('');
-      // Body: outer arc (CCW, through top) + left arm + seat-front arc (CW, through bottom) + right arm
-      // Back cushion: outer arc strip R 45→36, through top
-      // End caps: rounded rects at each arm tip
-      return `<path d="M95,50 A45,45 0 0,0 5,50 L22,50 A28,28 0 0,1 78,50 Z" fill="${col}" opacity=".88"/>` +
-             `<path d="M95,50 A45,45 0 0,0 5,50 L14,50 A36,36 0 0,0 86,50 L95,50 Z" fill="${dk}" opacity=".82"/>` +
+      return `<path d="M3,80 A52,52 0 0,0 97,80 L86,80 A38,38 0 0,1 14,80 Z" fill="${col}" opacity=".88"/>` +
+             `<path d="M3,80 A52,52 0 0,0 97,80 L90,80 A44,44 0 0,1 10,80 Z" fill="${dk}" opacity=".80"/>` +
              t +
-             `<rect x="2" y="43" width="11" height="14" rx="4" fill="${dk}" opacity=".88"/>` +
-             `<rect x="87" y="43" width="11" height="14" rx="4" fill="${dk}" opacity=".88"/>`;
+             `<rect x="2" y="79" width="14" height="19" rx="4" fill="${dk}" opacity=".9"/>` +
+             `<rect x="84" y="79" width="14" height="19" rx="4" fill="${dk}" opacity=".9"/>`;
     }
   },
   { cat:'AFR — Sofas', id:'afr-latitude-sofa', name:'Latitude Sofa 91"×42"', w:7.58, h:3.5, unit:'ft',
@@ -3318,6 +3435,8 @@ const CATALOG = [
     draw:(w,h,c)=>`<line x1="3" y1="50" x2="97" y2="50" stroke="${c}" stroke-width="8" stroke-linecap="round"/>` },
   { cat:'Shapes', id:'shape-arrow', name:'Arrow', w:8, h:1, unit:'ft', isShape:true,
     draw:(w,h,c)=>`<defs><marker id="apr-prev" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 z" fill="${c}"/></marker></defs><line x1="3" y1="50" x2="86" y2="50" stroke="${c}" stroke-width="8" stroke-linecap="round" marker-end="url(#apr-prev)"/>` },
+  { cat:'Shapes', id:'shape-polygon', name:'Room', w:10, h:8, unit:'ft', isShape:true,
+    draw:()=>'' },
 ];
 
 // ═══════════════════════════════════════════════
@@ -4450,7 +4569,19 @@ function refreshItemEl(item){
     }
   }
   const svg=el.querySelector('svg');
-  if(svg){const _svgDef=CATALOG.find(c=>c.id===item.type);svg.setAttribute('width',w);svg.setAttribute('height',h);svg.setAttribute('viewBox','0 0 100 100');svg.setAttribute('preserveAspectRatio','none');if(_svgDef)svg.innerHTML=_svgDef.isCallout?getCalloutSVGInner(item):_svgDef.draw(item.w,item.h,item.color||COLORS[0]);}
+  if(svg){
+    const _svgDef=CATALOG.find(c=>c.id===item.type);
+    if(_svgDef?.isShape){
+      // Shapes use pixel-based coordinates — replace SVG element via renderShapeSVG
+      const _tmp=document.createElement('div');
+      _tmp.innerHTML=renderShapeSVG(item,w,h);
+      if(_tmp.firstChild) svg.replaceWith(_tmp.firstChild);
+    } else {
+      svg.setAttribute('width',w);svg.setAttribute('height',h);
+      svg.setAttribute('viewBox','0 0 100 100');svg.setAttribute('preserveAspectRatio','none');
+      if(_svgDef) svg.innerHTML=_svgDef.isCallout?getCalloutSVGInner(item):_svgDef.draw(item.w,item.h,item.color||COLORS[0]);
+    }
+  }
   // Update text label overlay inline
   const def=CATALOG.find(c=>c.id===item.type);
   if(def?.isTextLabel){
@@ -6270,7 +6401,7 @@ svgBody rules:
 - No JS, no CSS, no foreignObject`;
   try{
     const controller1=new AbortController();
-    const t1=setTimeout(()=>controller1.abort(),20000);
+    const t1=setTimeout(()=>controller1.abort(),30000);
     let res;
     try{
       res=await fetch('https://api.anthropic.com/v1/messages',{
@@ -6282,7 +6413,7 @@ svgBody rules:
           'anthropic-version':'2023-06-01',
           'anthropic-dangerous-direct-browser-access':'true'
         },
-        body:JSON.stringify({model:'claude-sonnet-4-20250514',max_tokens:1000,system:sys,messages:[{role:'user',content:'Create floor plan symbol: '+prompt}]})});
+        body:JSON.stringify({model:'claude-opus-5',max_tokens:1000,system:sys,messages:[{role:'user',content:'Create floor plan symbol: '+prompt}]})});
     }catch(fetchErr){
       throw new Error('Network blocked: '+fetchErr.message+'. AI features only work when Floorcraft is open inside a Claude conversation.');
     }finally{ clearTimeout(t1); }
@@ -6329,7 +6460,13 @@ function saveAiToPalette(){
 }
 function buildCustomDef(parsed,label){
   const id='custom-'+Date.now();const svg=parsed.svgBody;
-  return{cat:'Custom',id,name:label||parsed.name,w:parsed.w,h:parsed.h,unit:'ft',draw:(w,h,c)=>svg.replace(/#b5832a/g,c).replace(/rgba\(181,131,42,0\.18\)/g,c+'30')};
+  return{cat:'Custom',id,name:label||parsed.name,w:parsed.w,h:parsed.h,unit:'ft',draw:(w,h,c)=>{
+    let result=svg;
+    result=result.replace(/(fill|stroke)="?#b5832a"?/g,`$1="${c}"`);
+    result=result.replace(/(fill|stroke)="?rgba\(181,131,42,0\.18\)"?/g,`$1="${c}4d"`);
+    result=result.replace(/(fill|stroke)="?rgba\(181,131,42,0\.5\)"?/g,`$1="${c}80"`);
+    return result;
+  }};
 }
 document.getElementById('ai-prompt').addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key==='Enter')generateAiPiece();});
 
@@ -6413,12 +6550,12 @@ CATALOG TYPES available: chair-banquet, chair-cross, chair-ghost, chair-chiavari
         signal: controller2.signal,
         headers: {
           'Content-Type': 'application/json',
-          'x-api-key': ANTHROPIC_API_KEY,
+          'x-api-key': getApiKey(),
           'anthropic-version': '2023-06-01',
           'anthropic-dangerous-direct-browser-access': 'true'
         },
         body: JSON.stringify({
-          model: 'claude-sonnet-4-20250514',
+          model: 'claude-opus-5',
           max_tokens: 2000,
           system: systemPrompt,
           messages: layoutHistory
@@ -6446,7 +6583,7 @@ CATALOG TYPES available: chair-banquet, chair-cross, chair-ghost, chair-chiavari
     const { message, actions = [] } = parsed;
     thinking.innerHTML = formatChatMsg(message);
     layoutHistory.push({ role: 'assistant', content: raw });
-    if (layoutHistory.length > 24) layoutHistory = layoutHistory.slice(-22);
+    if (layoutHistory.length > 32) layoutHistory = layoutHistory.slice(-28);
 
     // Handle actions
     if (actions.length > 0) {
@@ -6512,27 +6649,27 @@ function applyLayoutActions() {
 
       } else if (a.action === 'rotate') {
         const item = items.find(i => i.id === a.id);
-        if (!item) return;
+        if (!item) { errors.push(`Item ${a.id} not found for rotate`); return; }
         item.rotation = ((parseInt(a.rotation) % 360) + 360) % 360;
         refreshItemEl(item);
 
       } else if (a.action === 'resize') {
         const item = items.find(i => i.id === a.id);
-        if (!item) return;
+        if (!item) { errors.push(`Item ${a.id} not found for resize`); return; }
         item.w = Math.max(0.5, parseFloat(a.w));
         item.h = Math.max(0.5, parseFloat(a.h));
         refreshItemEl(item);
 
       } else if (a.action === 'delete') {
         const item = items.find(i => i.id === a.id);
-        if (!item) return;
+        if (!item) { errors.push(`Item ${a.id} not found for delete`); return; }
         items = items.filter(i => i.id !== a.id);
         document.getElementById('fi-' + a.id)?.remove();
         selectedIds.delete(a.id);
 
       } else if (a.action === 'duplicate') {
         const item = items.find(i => i.id === a.id);
-        if (!item) return;
+        if (!item) { errors.push(`Item ${a.id} not found for duplicate`); return; }
         const newItem = { ...JSON.parse(JSON.stringify(item)), id: ++idSeq, x: ftToPx(parseFloat(a.x)), y: ftToPx(parseFloat(a.y)), groupId: null, zIndex: items.length + 1 };
         items.push(newItem);
         renderItem(newItem);
